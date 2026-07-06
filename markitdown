@@ -1,0 +1,6 @@
+!pip install markitdown
+from markitdown import MarkItDown
+markitdown=MarkItDown()
+result=markitdown.convert('/content/IIMB-Test-Sample-Paper-2023.pdf')
+print(result.text_content)
+
